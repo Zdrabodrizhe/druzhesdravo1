@@ -1,0 +1,16 @@
+body { background-image: url("background.jpeg");
+      background-size: cover; 
+    background-position: center;  
+    background-repeat: no-repeat; 
+     background-attachment: fixed;  }
+     p {
+  display: flex;
+  justify-content: flex-end;   
+  margin: 0;                   
+}
+
+p img {
+  max-width: 45%;             
+  height: auto;                
+  border-radius: 12px;       
+}
